@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weatherly</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- <script src="script.js">  </script> -->
+</head>
+<body>
+    <h1 class="title">Weatherly</h1>
+    <div class="top">
+        <div class="search">
+            <input class="city-input" type="text" placeholder="Search city" spellcheck="false">
+            <button  class ="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+        
+        </div>
+        <div class="weather" style="display:none">
+            <h1 class="temp">22°c</h1>
+            <p class="date">Mon,30 Mar</p>
+            <h2 class="city">New York</h2>
+            <img class="we-image"src="images/rain (1).png"><a class="condition">Cloud</a>
+            <div class="details">
+                <div class="col">
+                    <img src="images/humidity.png">
+                  <div>
+                    <p class="humidity">50%</p>
+                    <p>Humidity</p>
+                  </div> 
+                </div>
+                <div class="col">
+                    <img src="images/wind.png">
+                  <div>
+                    <p class="Wind">20km/hr</p>
+                    <p>Wind speed</p>
+                  </div> 
+                </div>
+                <div class="col">
+                    <img src="images/ppt.png">
+                  <div>
+                    <p class="precipitate">10%</p>
+                    <p>Precipitation</p>
+                  </div> 
+                </div>
+            </div>
+        
+        <div class="forecast-container">
+          <div class="forecast-items">
+            <p>30 Mar</p>
+            <img src="images/rain (1).png">
+            <h4>29 °C</h4>
+          </div>
+          <div class="forecast-items">
+            <p>30 Mar</p>
+            <img src="images/rain (1).png">
+            <h4>29 °C</h4>
+          </div>
+          <div class="forecast-items">
+            <p>30 Mar</p>
+            <img src="images/rain (1).png">
+            <h4>29 °C</h4>
+          </div>
+          <div class="forecast-items">
+            <p>30 Mar</p>
+            <img src="images/rain (1).png">
+            <h4>29 °C</h4>
+          </div>
+            <div class="forecast-items">
+            <p>30 Mar</p>
+            <img src="images/rain (1).png">
+            <h4>29 °C</h4>
+          </div>
+        </div>
+      </div>
+      <div class="search-city-message">
+        <img src="images/search-city.png">
+        <h1>Search City</h1>
+        <p>Find out the weather conditions of the city</p>
+      </div>
+       <div class="not-found-message" style="display:none">
+        <img src="images/not-found.png">
+        <h1>Search City</h1>
+        <p>Find out the weather conditions of the city</p>
+      </div>
+    </div>
+    <script src="script.js">  </script>
+</body>
+</html>
